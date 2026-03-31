@@ -629,6 +629,7 @@ def get_plugin_config(
         agent=agent,
         project_name=project_name,
         agent_profile=agent_profile,
+        hook_context={"caller": "api"},
     )
 
     return result
@@ -669,6 +670,7 @@ def save_plugin_config(
         project_name=project_name,
         agent_profile=agent_profile,
         settings=settings,
+        hook_context={"caller": "api"},
     )
 
     # or do standard load
